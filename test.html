@@ -1,0 +1,870 @@
+<html lang="fr"><head>
+    <meta charset="utf-8">
+    <title>Studena — Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  <link id="all-fonts-link-font-geist" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist">.font-geist { font-family: 'Geist', sans-serif !important; }</style><link id="all-fonts-link-font-roboto" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-roboto">.font-roboto { font-family: 'Roboto', sans-serif !important; }</style><link id="all-fonts-link-font-montserrat" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-montserrat">.font-montserrat { font-family: 'Montserrat', sans-serif !important; }</style><link id="all-fonts-link-font-poppins" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-poppins">.font-poppins { font-family: 'Poppins', sans-serif !important; }</style><link id="all-fonts-link-font-playfair" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&amp;display=swap"><style id="all-fonts-style-font-playfair">.font-playfair { font-family: 'Playfair Display', serif !important; }</style><link id="all-fonts-link-font-instrument-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-instrument-serif">.font-instrument-serif { font-family: 'Instrument Serif', serif !important; }</style><link id="all-fonts-link-font-merriweather" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&amp;display=swap"><style id="all-fonts-style-font-merriweather">.font-merriweather { font-family: 'Merriweather', serif !important; }</style><link id="all-fonts-link-font-bricolage" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-bricolage">.font-bricolage { font-family: 'Bricolage Grotesque', sans-serif !important; }</style><link id="all-fonts-link-font-jakarta" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-jakarta">.font-jakarta { font-family: 'Plus Jakarta Sans', sans-serif !important; }</style><link id="all-fonts-link-font-manrope" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-manrope">.font-manrope { font-family: 'Manrope', sans-serif !important; }</style><link id="all-fonts-link-font-space-grotesk" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-space-grotesk">.font-space-grotesk { font-family: 'Space Grotesk', sans-serif !important; }</style><link id="all-fonts-link-font-work-sans" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-work-sans">.font-work-sans { font-family: 'Work Sans', sans-serif !important; }</style><link id="all-fonts-link-font-pt-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-pt-serif">.font-pt-serif { font-family: 'PT Serif', serif !important; }</style><link id="all-fonts-link-font-geist-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist-mono">.font-geist-mono { font-family: 'Geist Mono', monospace !important; }</style><link id="all-fonts-link-font-space-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-space-mono">.font-space-mono { font-family: 'Space Mono', monospace !important; }</style><link id="all-fonts-link-font-quicksand" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-quicksand">.font-quicksand { font-family: 'Quicksand', sans-serif !important; }</style><link id="all-fonts-link-font-nunito" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-nunito">.font-nunito { font-family: 'Nunito', sans-serif !important; }</style></head>
+  <body class="min-h-screen bg-[#0B0F1A] text-slate-200 antialiased selection:bg-indigo-500/20 selection:text-indigo-100" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;">
+    <div id="app" class="flex min-h-screen">
+      <!-- Sidebar -->
+      <aside id="sidebar" class="hidden md:flex w-72 flex-col border-r border-white/10 bg-black/20 backdrop-blur-sm">
+        <div class="px-5 pt-5 pb-4 border-b border-white/10">
+          <div class="flex items-center gap-3">
+            <div class="h-8 w-8 rounded-md bg-indigo-500/20 ring-1 ring-indigo-500/40 flex items-center justify-center text-indigo-300 text-sm tracking-tight font-medium">S</div>
+            <div class="flex flex-col">
+              <span class="text-[17px] leading-none tracking-tight font-semibold text-white/90">Studena</span>
+              <span class="text-[11px] leading-none text-slate-400 mt-1">Dashboard</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="flex-1 px-3 py-4 space-y-1">
+          <button data-tab="upload" class="tab-button w-full group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm hover:text-white hover:bg-white/5 ring-1 ring-transparent hover:ring-white/10 transition bg-white/10 ring-white/15 text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="upload" class="lucide lucide-upload w-4.5 h-4.5 text-slate-300 group-hover:text-white"><path d="M12 3v12"></path><path d="m17 8-5-5-5 5"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path></svg>
+            <span class="tracking-tight">Téléverser</span>
+          </button>
+          <button data-tab="students" class="tab-button w-full group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-slate-300 hover:text-white hover:bg-white/5 ring-1 ring-transparent hover:ring-white/10 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="graduation-cap" class="lucide lucide-graduation-cap w-4.5 h-4.5 text-slate-300 group-hover:text-white"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>
+            <span class="tracking-tight">Étudiants</span>
+          </button>
+          <button data-tab="teachers" class="tab-button w-full group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-slate-300 hover:text-white hover:bg-white/5 ring-1 ring-transparent hover:ring-white/10 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="user" class="lucide lucide-user w-4.5 h-4.5 text-slate-300 group-hover:text-white"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <span class="tracking-tight">Enseignants</span>
+          </button>
+        </nav>
+
+        <div class="px-4 py-4 border-t border-white/10">
+          <div class="text-[11px] text-slate-500">Espace de test</div>
+          <div class="mt-2 flex gap-2">
+            <button id="seedData" class="flex-1 text-[12px] px-3 py-1.5 rounded-md bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-slate-200 transition">Données démo</button>
+            <button id="resetData" class="flex-1 text-[12px] px-3 py-1.5 rounded-md bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-rose-200 transition">Réinitialiser</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Mobile topbar -->
+      <div class="md:hidden fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-[#0B0F1A]/90 backdrop-blur supports-[backdrop-filter]:bg-[#0B0F1A]/60">
+        <div class="h-14 px-4 flex items-center justify-between">
+          <button id="openDrawer" class="p-2 rounded-md hover:bg-white/5 ring-1 ring-white/10 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu w-5 h-5 text-slate-300"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
+          </button>
+          <div class="flex items-center gap-2">
+            <div class="h-7 w-7 rounded-md bg-indigo-500/20 ring-1 ring-indigo-500/40 flex items-center justify-center text-indigo-300 text-xs tracking-tight font-medium">S</div>
+            <span class="text-[16px] tracking-tight font-semibold text-white/90">Studena</span>
+          </div>
+          <div class="w-5"></div>
+        </div>
+        <div id="mobileTabs" class="px-3 pb-3 grid grid-cols-3 gap-2">
+          <button data-tab="upload" class="tab-button col-span-1 text-[12px] px-3 py-2 rounded-lg bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-slate-200 bg-white/10 ring-white/15 text-white">Upload</button>
+          <button data-tab="students" class="tab-button col-span-1 text-[12px] px-3 py-2 rounded-lg bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-slate-200">Étudiants</button>
+          <button data-tab="teachers" class="tab-button col-span-1 text-[12px] px-3 py-2 rounded-lg bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-slate-200">Enseignants</button>
+        </div>
+      </div>
+
+      <!-- Drawer panel (mobile) -->
+      <div id="drawer" class="md:hidden fixed inset-0 z-50 hidden">
+        <div class="absolute inset-0 bg-black/50" id="drawerBackdrop"></div>
+        <div class="absolute left-0 top-0 h-full w-72 bg-black/80 backdrop-blur border-r border-white/10 p-4">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <div class="h-7 w-7 rounded-md bg-indigo-500/20 ring-1 ring-indigo-500/40 flex items-center justify-center text-indigo-300 text-xs tracking-tight font-medium">S</div>
+              <span class="text-[16px] tracking-tight font-semibold text-white/90">Studena</span>
+            </div>
+            <button id="closeDrawer" class="p-2 rounded-md hover:bg-white/5 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+            </button>
+          </div>
+          <div class="mt-4 space-y-1">
+            <button data-tab="upload" class="tab-button w-full flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/5 ring-1 ring-white/10 text-slate-200 bg-white/10 ring-white/15 text-white">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="upload" class="lucide lucide-upload w-4.5 h-4.5"><path d="M12 3v12"></path><path d="m17 8-5-5-5 5"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path></svg> Téléverser
+            </button>
+            <button data-tab="students" class="tab-button w-full flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/5 ring-1 ring-white/10 text-slate-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="graduation-cap" class="lucide lucide-graduation-cap w-4.5 h-4.5"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg> Étudiants
+            </button>
+            <button data-tab="teachers" class="tab-button w-full flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/5 ring-1 ring-white/10 text-slate-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="user" class="lucide lucide-user w-4.5 h-4.5"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg> Enseignants
+            </button>
+          </div>
+          <div class="mt-6 border-t border-white/10 pt-4 space-x-2">
+            <button id="seedDataMobile" class="text-[12px] px-3 py-1.5 rounded-md bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-slate-200">Données démo</button>
+            <button id="resetDataMobile" class="text-[12px] px-3 py-1.5 rounded-md bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-rose-200">Réinitialiser</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main -->
+      <main class="flex-1 flex flex-col md:ml-0">
+        <!-- Topbar desktop -->
+        <header class="hidden md:flex items-center justify-between px-6 py-4 border-b border-white/10 bg-[#0B0F1A]/70 backdrop-blur sticky top-0 z-30">
+          <div class="flex items-center gap-3">
+            <div class="relative">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="search" class="lucide lucide-search absolute left-3 top-2.5 w-4 h-4 text-slate-400"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+              <input id="globalSearch" placeholder="Rechercher..." class="pl-9 pr-3 py-2 rounded-md bg-white/5 ring-1 ring-white/10 focus:ring-indigo-500/40 focus:outline-none text-sm placeholder:text-slate-500 text-slate-200 w-[260px] transition">
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="newUpload" class="hidden md:inline-flex items-center gap-2 px-3 py-2 rounded-md bg-indigo-500/10 hover:bg-indigo-500/20 ring-1 ring-indigo-500/30 text-indigo-200 text-sm transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus" class="lucide lucide-plus w-4 h-4"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+              <span class="tracking-tight">Nouvel upload</span>
+            </button>
+            <div class="h-8 w-8 rounded-full ring-1 ring-white/10 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1545996124-0501ebae84d0?q=80&amp;w=200&amp;auto=format&amp;fit=crop" alt="avatar" class="h-full w-full object-cover">
+            </div>
+          </div>
+        </header>
+
+        <!-- Content -->
+        <section id="content" class="flex-1 p-4 md:p-6 space-y-4 md:space-y-6">
+          <div class="space-y-6" data-anim-container="">
+            
+          <div class="flex items-start justify-between">
+            <div class="">
+              <h1 class="text-[22px] md:text-[24px] tracking-tight font-semibold text-white/90">Téléverser des données</h1>
+              <p class="text-sm text-slate-400 mt-1">Glissez-déposez vos CSV pour les étudiants et les enseignants.</p>
+            </div>
+            
+          </div>
+        
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6">
+              
+          <div class="group relative rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.05] transition p-5 md:p-6 opacity-0 translate-y-2 blur-[2px] duration-500" data-anim="">
+            <div class="flex items-start justify-between">
+              <div class="">
+                <div class="flex items-center gap-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="graduation-cap" class="lucide lucide-graduation-cap w-5 h-5 text-slate-300"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>
+                  <h2 class="text-[18px] tracking-tight font-semibold text-white/90">Étudiants</h2>
+                </div>
+                <p class="text-sm text-slate-400 mt-1">CSV avec colonnes: nom, matières, disponibilités, classes</p>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <label class="flex flex-col items-center justify-center gap-3 border-dashed hover:border-indigo-500/40 hover:bg-indigo-500/5 transition cursor-pointer bg-black/20 h-40 border-white/15 border rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-up" class="lucide lucide-file-up w-6 h-6 text-slate-300"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M12 12v6"></path><path d="m15 15-3-3-3 3"></path></svg>
+                <div class="text-center">
+                  <div class="text-sm text-slate-200">Glissez-déposez le fichier ici</div>
+                  <div class="text-[12px] text-slate-500 mt-1">ou cliquez pour parcourir</div>
+                </div>
+                <input type="file" accept=".csv,text/csv" class="hidden">
+              </label>
+
+              <div id="students-fileinfo" class="mt-3 hidden">
+                <div class="flex items-center justify-between px-3 py-2 rounded-md bg-white/5 ring-1 ring-white/10">
+                  <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="file" class="lucide lucide-file w-4 h-4 text-slate-300"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg>
+                    <span class="text-sm text-slate-200" id="students-filename"></span>
+                  </div>
+                  <button data-kind="students" class="clear-file text-[12px] px-2 py-1 rounded bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-slate-300">Retirer</button>
+                </div>
+              </div>
+
+              <div class="mt-4 flex items-center gap-2">
+                <button id="students-add" class="px-3 py-2 rounded-md text-sm tracking-tight bg-white/5 text-slate-400 ring-1 ring-white/10 cursor-not-allowed transition">
+                  Ajouter
+                </button>
+                <button id="students-sample" class="px-3 py-2 rounded-md text-sm tracking-tight bg-white/5 text-slate-200 ring-1 ring-white/10 hover:bg-white/10 transition">
+                  Exemple CSV
+                </button>
+              </div>
+            </div>
+          </div>
+        
+              
+          <div class="group relative rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.05] transition p-5 md:p-6 opacity-0 translate-y-2 blur-[2px] duration-500" data-anim="">
+            <div class="flex items-start justify-between">
+              <div>
+                <div class="flex items-center gap-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="user" class="lucide lucide-user w-5 h-5 text-slate-300"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  <h2 class="text-[18px] tracking-tight font-semibold text-white/90">Enseignants</h2>
+                </div>
+                <p class="text-sm text-slate-400 mt-1">CSV avec colonnes: nom, matières, disponibilités, classes</p>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <label class="flex flex-col items-center justify-center gap-3 h-40 rounded-lg border border-dashed border-white/15 bg-black/20 hover:border-indigo-500/40 hover:bg-indigo-500/5 transition cursor-pointer" id="teachers-drop">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-up" class="lucide lucide-file-up w-6 h-6 text-slate-300"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M12 12v6"></path><path d="m15 15-3-3-3 3"></path></svg>
+                <div class="text-center">
+                  <div class="text-sm text-slate-200">Glissez-déposez le fichier ici</div>
+                  <div class="text-[12px] text-slate-500 mt-1">ou cliquez pour parcourir</div>
+                </div>
+                <input type="file" accept=".csv,text/csv" id="teachers-input" class="hidden">
+              </label>
+
+              <div id="teachers-fileinfo" class="mt-3 hidden">
+                <div class="flex items-center justify-between px-3 py-2 rounded-md bg-white/5 ring-1 ring-white/10">
+                  <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="file" class="lucide lucide-file w-4 h-4 text-slate-300"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg>
+                    <span class="text-sm text-slate-200" id="teachers-filename"></span>
+                  </div>
+                  <button data-kind="teachers" class="clear-file text-[12px] px-2 py-1 rounded bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-slate-300">Retirer</button>
+                </div>
+              </div>
+
+              <div class="mt-4 flex items-center gap-2">
+                <button id="teachers-add" class="px-3 py-2 rounded-md text-sm tracking-tight bg-white/5 text-slate-400 ring-1 ring-white/10 cursor-not-allowed transition">
+                  Ajouter
+                </button>
+                <button id="teachers-sample" class="px-3 py-2 rounded-md text-sm tracking-tight bg-white/5 text-slate-200 ring-1 ring-white/10 hover:bg-white/10 transition">
+                  Exemple CSV
+                </button>
+              </div>
+            </div>
+          </div>
+        
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="fixed top-4 right-4 z-50 hidden">
+      <div class="flex items-center gap-3 px-4 py-2.5 rounded-lg bg-white/10 backdrop-blur ring-1 ring-white/15 shadow-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="badge-check" class="lucide lucide-badge-check w-4.5 h-4.5 text-emerald-300"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path><path d="m9 12 2 2 4-4"></path></svg>
+        <span id="toastMsg" class="text-sm text-slate-100"></span>
+      </div>
+    </div>
+
+    <script>
+      // ---- State ----
+      const state = {
+        tab: 'upload',       // 'upload' | 'students' | 'teachers' | 'match'
+        students: [],
+        teachers: [],
+        selectedStudentId: null,
+        q: ''
+      };
+
+      const contentEl = document.getElementById('content');
+
+      // ---- Utilities ----
+      const uid = () => Math.random().toString(36).slice(2, 9);
+      const avatar = (seed) => `https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&w=400&auto=format&fit=crop&ixid=${seed}`;
+      const teacherAvatar = (seed) => `https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=400&auto=format&fit=crop&ixid=${seed}`;
+      const cap = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+
+      function toast(msg, icon = 'badge-check') {
+        const t = document.getElementById('toast');
+        document.getElementById('toastMsg').textContent = msg;
+        t.querySelector('i').setAttribute('data-lucide', icon);
+        t.classList.remove('hidden', 'opacity-0', 'translate-y-2');
+        t.classList.add('transition', 'duration-300', 'opacity-0', 'translate-y-2');
+        requestAnimationFrame(() => {
+          t.classList.remove('opacity-0','translate-y-2');
+        });
+        setTimeout(() => {
+          t.classList.add('opacity-0','translate-y-2');
+          setTimeout(() => t.classList.add('hidden'), 280);
+        }, 2200);
+        lucide.createIcons({ attrs: { 'stroke-width': 1.5 }});
+      }
+
+      function smartSplit(line, sep=',') {
+        const re = sep === ',' ? /,(?=(?:[^"]*"[^"]*")*[^"]*$)/g : /;(?=(?:[^"]*"[^"]*")*[^"]*$)/g;
+        return line.split(re).map(s => s.replace(/^"(.*)"$/, '$1').trim());
+      }
+
+      function parseCSV(text) {
+        const rows = text.split(/\r?\n/).filter(l => l.trim().length);
+        if (!rows.length) return [];
+        let useSep = (rows[0].split(';').length > rows[0].split(',').length) ? ';' : ',';
+        const headers = smartSplit(rows[0], useSep).map(h => h.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim());
+        const idx = (name) => headers.findIndex(h => h === name || h.includes(name));
+        const iName = idx('name') !== -1 ? idx('name') : idx('nom');
+        const iSubj = idx('subjects') !== -1 ? idx('subjects') : idx('matieres');
+        const iDisp = idx('disponibilites') !== -1 ? idx('disponibilites') : idx('disponibilite');
+        const iClass = idx('classes');
+        const out = [];
+        for (let i=1;i<rows.length;i++) {
+          const parts = smartSplit(rows[i], useSep);
+          if (!parts.length) continue;
+          const name = (parts[iName] || '').trim();
+          if (!name) continue;
+          const subjects = ((parts[iSubj] || '')).split(/[,;|]/).map(s => s.trim()).filter(Boolean);
+          const dispo = ((parts[iDisp] || '')).split(/[,;|]/).map(s => s.trim()).filter(Boolean);
+          const classes = ((parts[iClass] || '')).split(/[,;|]/).map(s => s.trim()).filter(Boolean);
+          out.push({ id: uid(), name, subjects, availability: dispo, classes });
+        }
+        return out;
+      }
+
+      // Basic overlap scoring
+      function computeMatches(student, teachers) {
+        const normalize = (x) => (x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+        const studs = new Set(student.subjects.map(s => normalize(s)));
+        const sclasses = new Set(student.classes.map(c => normalize(c)));
+        const sdays = student.availability.map(a => normalize(a).split(/\s|-/)[0]); // first token (day)
+        const sdaysSet = new Set(sdays);
+
+        return teachers.map(t => {
+          const tsubs = t.subjects.map(s => normalize(s));
+          const tclasses = t.classes.map(c => normalize(c));
+          const tdays = t.availability.map(a => normalize(a).split(/\s|-/)[0]);
+
+          const subjOverlap = tsubs.filter(s => studs.has(s));
+          const classOverlap = tclasses.filter(c => sclasses.has(c));
+          const dayOverlap = tdays.filter(d => sdaysSet.has(d));
+
+          const score = subjOverlap.length * 3 + dayOverlap.length * 2 + (classOverlap.length ? 1 : 0);
+          return {
+            teacher: t,
+            score,
+            details: {
+              subj: subjOverlap,
+              days: Array.from(new Set(dayOverlap)),
+              classes: Array.from(new Set(classOverlap))
+            }
+          };
+        })
+        .filter(m => m.score > 0)
+        .sort((a,b) => b.score - a.score)
+        .slice(0, 12);
+      }
+
+      // ---- Seed Data ----
+      function seedDemo() {
+        const demoStudents = [
+          { name: 'Lina Morel', subjects: ['Maths','Physique'], availability: ['Lun 9-12','Mer 14-16'], classes: ['3e','2nde'] },
+          { name: 'Amir Benali', subjects: ['SVT','Chimie'], availability: ['Mar 10-12','Jeu 13-16'], classes: ['1ère','Terminale'] },
+          { name: 'Camille Durand', subjects: ['Français','Histoire'], availability: ['Lun 14-16','Ven 9-11'], classes: ['6e','5e'] },
+          { name: 'Noah Petit', subjects: ['Anglais','Français'], availability: ['Mar 9-12','Jeu 9-12'], classes: ['4e','3e'] },
+          { name: 'Sofia Rossi', subjects: ['Maths','Info'], availability: ['Mer 10-12','Ven 14-16'], classes: ['2nde','1ère'] },
+          { name: 'Yanis Lefevre', subjects: ['EPS'], availability: ['Lun 9-11','Mer 15-17'], classes: ['6e','5e','4e'] },
+        ].map((s,i)=>({ id: uid(), avatar: avatar(i+1), ...s }));
+
+        const demoTeachers = [
+          { name: 'Mme Bernard', subjects: ['Maths','Info'], availability: ['Lun 9-12','Mer 10-12'], classes: ['2nde','1ère','Terminale'] },
+          { name: 'M. Martin', subjects: ['Physique','Chimie'], availability: ['Mar 10-12','Jeu 13-16'], classes: ['1ère','Terminale'] },
+          { name: 'Mme Lopez', subjects: ['Français','Histoire'], availability: ['Lun 14-16','Ven 9-11'], classes: ['6e','5e','4e'] },
+          { name: 'M. Smith', subjects: ['Anglais'], availability: ['Mar 9-12','Jeu 9-12'], classes: ['3e','2nde'] },
+          { name: 'M. Dupont', subjects: ['SVT'], availability: ['Mar 10-12','Ven 14-16'], classes: ['1ère'] },
+          { name: 'Mme Cohen', subjects: ['EPS'], availability: ['Mer 15-17','Lun 9-11'], classes: ['6e','5e','4e'] },
+        ].map((t,i)=>({ id: uid(), avatar: teacherAvatar(i+21), ...t }));
+
+        state.students = demoStudents;
+        state.teachers = demoTeachers;
+        saveLocal();
+      }
+
+      // ---- Storage ----
+      function saveLocal() {
+        localStorage.setItem('studena-data', JSON.stringify({
+          students: state.students,
+          teachers: state.teachers
+        }));
+      }
+      function loadLocal() {
+        const raw = localStorage.getItem('studena-data');
+        if (raw) {
+          try {
+            const d = JSON.parse(raw);
+            state.students = d.students || [];
+            state.teachers = d.teachers || [];
+          } catch(e){}
+        }
+      }
+
+      // ---- Rendering ----
+      function render() {
+        if (state.tab === 'upload') return renderUpload();
+        if (state.tab === 'students') return renderStudents();
+        if (state.tab === 'teachers') return renderTeachers();
+        if (state.tab === 'match') return renderMatchView();
+      }
+
+      function headerSection(title, subtitle, actionsHtml='') {
+        return `
+          <div class="flex items-start justify-between">
+            <div>
+              <h1 class="text-[22px] md:text-[24px] tracking-tight font-semibold text-white/90">${title}</h1>
+              ${subtitle ? `<p class="text-sm text-slate-400 mt-1">${subtitle}</p>` : ''}
+            </div>
+            ${actionsHtml}
+          </div>
+        `;
+      }
+
+      // Upload view
+      let pendingFiles = { students: null, teachers: null };
+
+      function renderUpload() {
+        contentEl.innerHTML = `
+          <div class="space-y-6" data-anim-container>
+            ${headerSection('Téléverser des données', 'Glissez-déposez vos CSV pour les étudiants et les enseignants.')}
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6">
+              ${dropZone('students', 'Étudiants')}
+              ${dropZone('teachers', 'Enseignants')}
+            </div>
+          </div>
+        `;
+        afterRender();
+        setupDrop('students');
+        setupDrop('teachers');
+      }
+
+      function dropZone(kind, label) {
+        const hasFile = pendingFiles[kind] ? true : false;
+        return `
+          <div class="group relative rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.05] transition p-5 md:p-6" data-anim>
+            <div class="flex items-start justify-between">
+              <div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="${kind === 'students' ? 'graduation-cap' : 'user'}" class="w-5 h-5 text-slate-300"></i>
+                  <h2 class="text-[18px] tracking-tight font-semibold text-white/90">${label}</h2>
+                </div>
+                <p class="text-sm text-slate-400 mt-1">CSV avec colonnes: nom, matières, disponibilités, classes</p>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <label class="flex flex-col items-center justify-center gap-3 h-40 rounded-lg border border-dashed border-white/15 bg-black/20 hover:border-indigo-500/40 hover:bg-indigo-500/5 transition cursor-pointer" id="${kind}-drop">
+                <i data-lucide="file-up" class="w-6 h-6 text-slate-300"></i>
+                <div class="text-center">
+                  <div class="text-sm text-slate-200">Glissez-déposez le fichier ici</div>
+                  <div class="text-[12px] text-slate-500 mt-1">ou cliquez pour parcourir</div>
+                </div>
+                <input type="file" accept=".csv,text/csv" id="${kind}-input" class="hidden" />
+              </label>
+
+              <div id="${kind}-fileinfo" class="mt-3 ${hasFile ? '' : 'hidden'}">
+                <div class="flex items-center justify-between px-3 py-2 rounded-md bg-white/5 ring-1 ring-white/10">
+                  <div class="flex items-center gap-2">
+                    <i data-lucide="file" class="w-4 h-4 text-slate-300"></i>
+                    <span class="text-sm text-slate-200" id="${kind}-filename">${hasFile ? pendingFiles[kind].name : ''}</span>
+                  </div>
+                  <button data-kind="${kind}" class="clear-file text-[12px] px-2 py-1 rounded bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-slate-300">Retirer</button>
+                </div>
+              </div>
+
+              <div class="mt-4 flex items-center gap-2">
+                <button id="${kind}-add" class="px-3 py-2 rounded-md text-sm tracking-tight ${hasFile ? 'bg-emerald-500/15 text-emerald-200 ring-1 ring-emerald-500/30 hover:bg-emerald-500/25' : 'bg-white/5 text-slate-400 ring-1 ring-white/10 cursor-not-allowed'} transition">
+                  Ajouter
+                </button>
+                <button id="${kind}-sample" class="px-3 py-2 rounded-md text-sm tracking-tight bg-white/5 text-slate-200 ring-1 ring-white/10 hover:bg-white/10 transition">
+                  Exemple CSV
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function setupDrop(kind) {
+        const drop = document.getElementById(`${kind}-drop`);
+        const input = document.getElementById(`${kind}-input`);
+        const fileInfo = document.getElementById(`${kind}-fileinfo`);
+        const fileName = document.getElementById(`${kind}-filename`);
+        const addBtn = document.getElementById(`${kind}-add`);
+        const sampleBtn = document.getElementById(`${kind}-sample`);
+
+        function setFile(file) {
+          pendingFiles[kind] = file;
+          fileName.textContent = file.name;
+          fileInfo.classList.remove('hidden');
+          addBtn.className = "px-3 py-2 rounded-md text-sm tracking-tight bg-emerald-500/15 text-emerald-200 ring-1 ring-emerald-500/30 hover:bg-emerald-500/25 transition";
+        }
+
+        drop.addEventListener('click', () => input.click());
+        drop.addEventListener('dragover', (e) => {
+          e.preventDefault();
+          drop.classList.add('ring-2','ring-indigo-500/40','bg-indigo-500/10');
+        });
+        drop.addEventListener('dragleave', (e) => {
+          e.preventDefault();
+          drop.classList.remove('ring-2','ring-indigo-500/40','bg-indigo-500/10');
+        });
+        drop.addEventListener('drop', (e) => {
+          e.preventDefault();
+          drop.classList.remove('ring-2','ring-indigo-500/40','bg-indigo-500/10');
+          const file = e.dataTransfer.files[0];
+          if (file) setFile(file);
+        });
+        input.addEventListener('change', (e) => {
+          const file = e.target.files[0];
+          if (file) setFile(file);
+        });
+
+        contentEl.querySelectorAll('.clear-file').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const k = e.currentTarget.getAttribute('data-kind');
+            pendingFiles[k] = null;
+            renderUpload();
+          });
+        });
+
+        addBtn.addEventListener('click', async () => {
+          const f = pendingFiles[kind];
+          if (!f) return;
+          const text = await f.text();
+          const parsed = parseCSV(text);
+          if (!parsed.length) { toast("Le fichier est vide ou invalide", 'alert-triangle'); return; }
+          // map to correct shape with avatars
+          if (kind === 'students') {
+            parsed.forEach((s, i) => state.students.push({ id: uid(), avatar: avatar(i+Math.floor(Math.random()*999)), ...s }));
+          } else {
+            parsed.forEach((t, i) => state.teachers.push({ id: uid(), avatar: teacherAvatar(i+Math.floor(Math.random()*999)), ...t }));
+          }
+          saveLocal();
+          pendingFiles[kind] = null;
+          renderUpload();
+          toast(`${parsed.length} ${kind === 'students' ? 'étudiant(s)' : 'enseignant(s)'} ajoutés`);
+        });
+
+        sampleBtn.addEventListener('click', () => {
+          const sample = [
+            'nom,matieres,disponibilites,classes',
+            'Alice Martin,"Maths; Physique","Lun 9-12; Mer 14-16","2nde; 1ère"',
+            'Marc Duval,"Français; Histoire","Mar 10-12; Ven 9-11","6e; 5e"'
+          ].join('\n');
+          const blob = new Blob([sample], { type: 'text/csv;charset=utf-8;' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `exemple_${kind}.csv`;
+          a.click();
+          URL.revokeObjectURL(url);
+        });
+      }
+
+      // Students list
+      function renderStudents() {
+        const q = state.q.trim().toLowerCase();
+        const filtered = state.students.filter(s => !q || s.name.toLowerCase().includes(q) || (s.subjects.join(' ').toLowerCase().includes(q)));
+        contentEl.innerHTML = `
+          <div class="space-y-5" data-anim-container>
+            ${headerSection('Étudiants', `${filtered.length} élément(s)` , `
+              <div class="hidden md:flex items-center gap-2">
+                <div class="relative">
+                  <i data-lucide="search" class="absolute left-3 top-2.5 w-4 h-4 text-slate-400"></i>
+                  <input id="studentsSearch" placeholder="Rechercher un étudiant..." class="pl-9 pr-3 py-2 rounded-md bg-white/5 ring-1 ring-white/10 focus:ring-indigo-500/40 focus:outline-none text-sm placeholder:text-slate-500 text-slate-200 w-[260px] transition" />
+                </div>
+              </div>
+            `)}
+            ${!filtered.length ? emptyState('Aucun étudiant trouvé', 'Ajoutez des étudiants via l’onglet Upload ou modifiez la recherche.') : `
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+              ${filtered.map((s,i)=>studentCard(s,i)).join('')}
+            </div>
+            `}
+          </div>
+        `;
+        afterRender();
+        const searchEl = document.getElementById('studentsSearch');
+        if (searchEl) {
+          searchEl.value = state.q || '';
+          searchEl.addEventListener('input', (e)=>{ state.q = e.target.value; renderStudents(); });
+        }
+      }
+
+      function studentCard(s, i) {
+        return `
+          <div class="group rounded-xl bg-white/[0.03] hover:bg-white/[0.06] ring-1 ring-white/10 hover:ring-white/20 transition p-4" data-anim style="--delay:${i}">
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-full overflow-hidden ring-1 ring-white/10 shrink-0">
+                <img src="https://images.unsplash.com/photo-1621619856624-42fd193a0661?w=1080&q=80" alt="${s.name}" class="h-full w-full object-cover">
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="truncate">
+                    <div class="text-[15px] tracking-tight font-semibold text-white/90 truncate">${s.name}</div>
+                    <div class="text-[12px] text-slate-400 truncate mt-0.5">${(s.subjects || []).join(' · ') || '—'}</div>
+                  </div>
+                  <button data-student="${s.id}" class="view-match inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-indigo-500/15 hover:bg-indigo-500/25 ring-1 ring-indigo-500/30 text-indigo-200 text-[12px] transition shrink-0">
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                    Voir les matchs
+                  </button>
+                </div>
+                <div class="mt-3 flex flex-wrap gap-1.5">
+                  ${(s.classes || []).slice(0,3).map(c=>`<span class="text-[11px] px-2 py-0.5 rounded-md bg-white/5 ring-1 ring-white/10 text-slate-300">${c}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // Teachers list
+      function renderTeachers() {
+        const q = state.q.trim().toLowerCase();
+        const filtered = state.teachers.filter(t => !q || t.name.toLowerCase().includes(q) || (t.subjects.join(' ').toLowerCase().includes(q)));
+        contentEl.innerHTML = `
+          <div class="space-y-5" data-anim-container>
+            ${headerSection('Enseignants', `${filtered.length} élément(s)`, `
+              <div class="hidden md:flex items-center gap-2">
+                <div class="relative">
+                  <i data-lucide="search" class="absolute left-3 top-2.5 w-4 h-4 text-slate-400"></i>
+                  <input id="teachersSearch" placeholder="Rechercher un enseignant..." class="pl-9 pr-3 py-2 rounded-md bg-white/5 ring-1 ring-white/10 focus:ring-indigo-500/40 focus:outline-none text-sm placeholder:text-slate-500 text-slate-200 w-[260px] transition" />
+                </div>
+              </div>
+            `)}
+            ${!filtered.length ? emptyState('Aucun enseignant trouvé', 'Ajoutez des enseignants via l’onglet Upload ou modifiez la recherche.') : `
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+              ${filtered.map((t,i)=>teacherCard(t,i)).join('')}
+            </div>
+            `}
+          </div>
+        `;
+        afterRender();
+        const searchEl = document.getElementById('teachersSearch');
+        if (searchEl) {
+          searchEl.value = state.q || '';
+          searchEl.addEventListener('input', (e)=>{ state.q = e.target.value; renderTeachers(); });
+        }
+      }
+
+      function teacherCard(t, i) {
+        return `
+          <div class="group rounded-xl bg-white/[0.03] hover:bg-white/[0.06] ring-1 ring-white/10 hover:ring-white/20 transition p-4" data-anim style="--delay:${i}">
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-full overflow-hidden ring-1 ring-white/10 shrink-0">
+                <img src="https://images.unsplash.com/photo-1642615835477-d303d7dc9ee9?w=1080&q=80" alt="${t.name}" class="h-full w-full object-cover">
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="truncate">
+                    <div class="text-[15px] tracking-tight font-semibold text-white/90 truncate">${t.name}</div>
+                    <div class="text-[12px] text-slate-400 truncate mt-0.5">${(t.subjects || []).join(' · ') || '—'}</div>
+                  </div>
+                </div>
+                <div class="mt-3 flex flex-wrap gap-1.5">
+                  ${(t.classes || []).slice(0,4).map(c=>`<span class="text-[11px] px-2 py-0.5 rounded-md bg-white/5 ring-1 ring-white/10 text-slate-300">${c}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // Match view for a selected student
+      function renderMatchView() {
+        const s = state.students.find(x => x.id === state.selectedStudentId);
+        const matches = s ? computeMatches(s, state.teachers) : [];
+        contentEl.innerHTML = `
+          <div class="space-y-6" data-anim-container>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <button id="backToStudents" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white/5 hover:bg-white/10 ring-1 ring-white/10 text-slate-300 text-[12px] transition">
+                  <i data-lucide="chevron-left" class="w-4 h-4"></i> Retour
+                </button>
+                <div class="flex items-center gap-3">
+                  <div class="h-10 w-10 rounded-full overflow-hidden ring-1 ring-white/10">
+                    <img src="https://images.unsplash.com/photo-1635151227785-429f420c6b9d?w=1080&q=80" alt="${s?.name || ''}" class="h-full w-full object-cover">
+                  </div>
+                  <div>
+                    <h1 class="text-[20px] md:text-[22px] tracking-tight font-semibold text-white/90">${s?.name || '—'}</h1>
+                    <div class="text-[12px] text-slate-400 mt-0.5">${(s?.subjects || []).join(' · ')}</div>
+                  </div>
+                </div>
+              </div>
+              <div class="text-[12px] text-slate-400">
+                ${matches.length ? matches.length + ' résultat(s)' : 'Aucune correspondance'}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+              <div class="lg:col-span-2 space-y-3">
+                ${matches.length ? matches.map((m,i)=>matchCard(m,i)).join('') : emptyState('Aucun match trouvé', 'Ajustez les matières, disponibilités ou classes.')}
+              </div>
+              <div class="lg:col-span-1">
+                <div class="rounded-xl bg-white/[0.03] ring-1 ring-white/10 p-4">
+                  <div class="text-[13px] tracking-tight font-semibold text-white/90">Profil étudiant</div>
+                  <div class="mt-3 space-y-2">
+                    <div>
+                      <div class="text-[11px] text-slate-400 mb-1">Matières</div>
+                      <div class="flex flex-wrap gap-1.5">
+                        ${(s?.subjects || []).map(x=>`<span class="text-[11px] px-2 py-0.5 rounded bg-white/5 ring-1 ring-white/10">${x}</span>`).join('')}
+                      </div>
+                    </div>
+                    <div>
+                      <div class="text-[11px] text-slate-400 mb-1">Disponibilités</div>
+                      <div class="flex flex-wrap gap-1.5">
+                        ${(s?.availability || []).map(x=>`<span class="text-[11px] px-2 py-0.5 rounded bg-white/5 ring-1 ring-white/10">${x}</span>`).join('')}
+                      </div>
+                    </div>
+                    <div>
+                      <div class="text-[11px] text-slate-400 mb-1">Classes</div>
+                      <div class="flex flex-wrap gap-1.5">
+                        ${(s?.classes || []).map(x=>`<span class="text-[11px] px-2 py-0.5 rounded bg-white/5 ring-1 ring-white/10">${x}</span>`).join('')}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-4 rounded-xl bg-white/[0.03] ring-1 ring-white/10 p-4">
+                  <div class="text-[13px] tracking-tight font-semibold text-white/90">Score — règles</div>
+                  <ul class="mt-2 text-[12px] text-slate-400 space-y-1.5 list-disc pl-5">
+                    <li>+3 par matière en commun</li>
+                    <li>+2 par jour de disponibilité en commun</li>
+                    <li>+1 si au moins une classe correspond</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+        afterRender();
+        const back = document.getElementById('backToStudents');
+        if (back) back.addEventListener('click', () => { state.tab = 'students'; state.selectedStudentId = null; render(); });
+      }
+
+      function matchCard(m, i) {
+        const maxScore = Math.max(10, m.score + 3); // normalize a bit
+        const pct = Math.min(100, Math.round((m.score / maxScore) * 100));
+        return `
+          <div class="rounded-xl bg-white/[0.03] ring-1 ring-white/10 p-4 hover:bg-white/[0.05] hover:ring-white/20 transition" data-anim style="--delay:${i}">
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-full overflow-hidden ring-1 ring-white/10">
+                <img src="https://images.unsplash.com/photo-1621619856624-42fd193a0661?w=1080&q=80" alt="${m.teacher.name}" class="h-full w-full object-cover">
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="truncate">
+                    <div class="text-[15px] tracking-tight font-semibold text-white/90 truncate">${m.teacher.name}</div>
+                    <div class="text-[12px] text-slate-400 truncate mt-0.5">${(m.teacher.subjects || []).join(' · ')}</div>
+                  </div>
+                  <div class="text-right shrink-0">
+                    <div class="text-[12px] text-slate-300">${m.score} pts</div>
+                    <div class="mt-1 w-28 h-1.5 rounded bg-white/5 ring-1 ring-white/10 overflow-hidden">
+                      <div class="h-full bg-indigo-500/70" style="width:${pct}%"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-3 flex flex-wrap gap-1.5">
+                  ${m.details.subj.map(x=>`<span class="text-[11px] px-2 py-0.5 rounded-md bg-emerald-500/10 ring-1 ring-emerald-500/30 text-emerald-200">Matière: ${x}</span>`).join('')}
+                  ${m.details.days.map(x=>`<span class="text-[11px] px-2 py-0.5 rounded-md bg-indigo-500/10 ring-1 ring-indigo-500/30 text-indigo-200">Dispo: ${cap(x)}</span>`).join('')}
+                  ${m.details.classes.map(x=>`<span class="text-[11px] px-2 py-0.5 rounded-md bg-fuchsia-500/10 ring-1 ring-fuchsia-500/30 text-fuchsia-200">Classe: ${x}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function emptyState(title, desc) {
+        return `
+          <div class="flex flex-col items-center justify-center text-center px-6 py-14 rounded-xl bg-white/[0.02] ring-1 ring-white/10">
+            <i data-lucide="inbox" class="w-6 h-6 text-slate-400"></i>
+            <div class="mt-2 text-[15px] tracking-tight font-semibold text-white/90">${title}</div>
+            <p class="mt-1 text-sm text-slate-400">${desc}</p>
+          </div>
+        `;
+      }
+
+      // ---- Interactions & Setup ----
+      function highlightActiveTab() {
+        document.querySelectorAll('.tab-button').forEach(btn => {
+          const target = btn.getAttribute('data-tab');
+          if (!target) return;
+          if (target === state.tab) {
+            btn.classList.add('bg-white/10','ring-white/15','text-white');
+            btn.classList.remove('text-slate-300');
+          } else {
+            btn.classList.remove('bg-white/10','ring-white/15','text-white');
+          }
+        });
+      }
+
+      function afterRender() {
+        // Icons
+        lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
+
+        // View match buttons
+        contentEl.querySelectorAll('.view-match').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const id = e.currentTarget.getAttribute('data-student');
+            state.selectedStudentId = id;
+            state.tab = 'match';
+            render();
+          });
+        });
+
+        // Global search wiring
+        const global = document.getElementById('globalSearch');
+        if (global) {
+          global.value = state.q || '';
+          global.oninput = (e) => {
+            state.q = e.target.value;
+            if (state.tab === 'students') renderStudents();
+            if (state.tab === 'teachers') renderTeachers();
+          };
+        }
+
+        // Animations (staggered)
+        const container = contentEl.querySelector('[data-anim-container]');
+        if (container) {
+          const items = container.querySelectorAll('[data-anim]');
+          items.forEach((el, idx) => {
+            el.classList.add('opacity-0','translate-y-2','blur-[2px]','transition','duration-500');
+            setTimeout(() => {
+              el.classList.remove('opacity-0','translate-y-2','blur-[2px]');
+            }, 40 + (idx * 40));
+          });
+        }
+      }
+
+      // Sidebar tab clicks
+      function wireTabs() {
+        document.querySelectorAll('.tab-button').forEach(btn => {
+          const tab = btn.getAttribute('data-tab');
+          if (!tab) return;
+          btn.addEventListener('click', () => {
+            state.tab = tab;
+            state.selectedStudentId = null;
+            render();
+            highlightActiveTab();
+            // Close drawer if mobile
+            closeDrawer();
+          });
+        });
+      }
+
+      // Drawer controls
+      function openDrawer() {
+        const d = document.getElementById('drawer');
+        d.classList.remove('hidden');
+      }
+      function closeDrawer() {
+        const d = document.getElementById('drawer');
+        d.classList.add('hidden');
+      }
+
+      // Seed/reset
+      function wireSeedReset() {
+        const seedBtns = [document.getElementById('seedData'), document.getElementById('seedDataMobile')].filter(Boolean);
+        const resetBtns = [document.getElementById('resetData'), document.getElementById('resetDataMobile')].filter(Boolean);
+        seedBtns.forEach(b => b.addEventListener('click', () => {
+          seedDemo(); render(); highlightActiveTab(); toast('Données de démonstration ajoutées');
+          closeDrawer();
+        }));
+        resetBtns.forEach(b => b.addEventListener('click', () => {
+          state.students = []; state.teachers = []; saveLocal(); render(); highlightActiveTab(); toast('Données effacées', 'trash-2');
+          closeDrawer();
+        }));
+      }
+
+      // Topbar quick "Nouvel upload"
+      document.getElementById('newUpload')?.addEventListener('click', () => {
+        state.tab = 'upload'; render(); highlightActiveTab();
+      });
+
+      // Drawer buttons
+      document.getElementById('openDrawer')?.addEventListener('click', openDrawer);
+      document.getElementById('closeDrawer')?.addEventListener('click', closeDrawer);
+      document.getElementById('drawerBackdrop')?.addEventListener('click', closeDrawer);
+
+      // Init
+      loadLocal();
+      if (!state.students.length && !state.teachers.length) seedDemo();
+      render();
+      wireTabs();
+      wireSeedReset();
+      highlightActiveTab();
+      afterRender();
+    </script>
+  
+</body></html>
